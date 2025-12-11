@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "advent-of-code-2025"
+version = "0.1.0"
+description = ""
+authors = ["Walt Jones <wjones@sram.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.11"
+duckdb = ">=1.4.3,<2.0.0"
+numpy = "^2.3.5"
+pandas = "^2.3.3"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
